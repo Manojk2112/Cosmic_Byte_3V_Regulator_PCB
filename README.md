@@ -4,6 +4,12 @@ Cosmic Byte Nexus 3.0V Rechargeable Battery Module
 
 A custom drop-in PCB designed in EasyEDA to replace the 2×AAA battery setup in a Cosmic Byte Nexus wireless controller with a rechargeable 3.7V LiPo pouch cell and regulated 3.0V rail.
 
+## PCB Images
+
+![3D image](images/PCB_Front_3D.png)
+
+![2D image](images/PCB_TOP_2D.png)
+
 Key Features
 USB-C Input (USB1 — USB-TYPE-C-006): Parallels VBUS (A9/B9), grounds shield/return pins, and uses dual 5.1kΩ pull-down resistors on CC1/CC2 for 5V negotiation.
 LiPo Charging (U1 — TP4056-42-ESOP8): Configured with a 3.3kΩ PROG resistor (~360 mA charge rate) and dual status LEDs (KT-0603R / KT-0805G).
